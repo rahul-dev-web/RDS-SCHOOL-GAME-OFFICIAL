@@ -1,0 +1,41 @@
+# Godot 4 editor/import caches
+.godot/
+.import/
+.mono/
+.export/
+export.cfg
+export_presets.cfg
+
+# Godot export/build output
+/build/
+/dist/
+/exports/
+*.pck
+*.apk
+*.aab
+*.ipa
+
+# Blender backup and temporary files
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+*.tmp
+*.bak
+
+# Logs and crash dumps
+*.log
+*.dmp
+crash_*.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Archives and generated packages
+*.zip
+*.7z
+*.rar
